@@ -1,0 +1,187 @@
+Steg 2
+1) mkdir min-git-labb
+cd min-git-labb
+git init -b main
+
+2) nano README.md
+duck
+moose
+cat
+
+3)git add README.md
+git commit -m "Initial commit"
+
+4) git checkout -b feature1
+
+5) nano README.md
+Duck
+Mouse
+Cat
+Dog
+
+Git add README.md
+Git commit -m ”Add dog and fix moose typo”
+
+6) git checkout main
+Nano README.md 
+Duck
+Mammoth
+Cat
+Dog
+
+Git add README.md
+Git commit -m ”Change mouse to mammoth”
+
+7) git merge feature1
+Nano README.md
+
+Duck 
+Mahmut
+Mouse
+Cat
+Dog
+
+Git add README.md
+Git commit -m ”REsolved merge conflict”
+
+
+
+8)git tag extinct -m "Tagging the merge commit"
+
+9)git reset --hard HEAD~1
+Nano README.md
+
+10) git branch feature2
+
+11) nano README.md
+Duck
+Mammoth
+Cat
+Git add README.md
+Git commit -m ” Capitalize all animal names”
+
+12) git checkout feature2
+
+touch fix1.txt
+git add fix1.txt
+git commit -m "Add fix1.txt"
+
+touch fix2.txt
+git add fix2.txt
+git commit -m "Add fix2.txt"
+
+13) git checkout main
+Ls
+
+14) git log feature2 --oneline
+git cherry-pick 41d0629
+Steg 2
+1) mkdir min-git-labb
+cd min-git-labb
+git init -b main
+
+2) nano README.md
+duck
+moose
+cat
+
+3)git add README.md
+git commit -m "Initial commit"
+
+4) git checkout -b feature1
+
+5) nano README.md
+Duck
+Mouse
+Cat
+Dog
+
+Git add README.md
+Git commit -m ”Add dog and fix moose typo”
+
+6) git checkout main
+Nano README.md 
+Duck
+Mammoth
+Cat
+Dog
+
+Git add README.md
+Git commit -m ”Change mouse to mammoth”
+
+7) git merge feature1
+Nano README.md
+
+Duck 
+Mahmut
+Mouse
+Cat
+Dog
+
+Git add README.md
+Git commit -m ”REsolved merge conflict”
+
+
+
+8)git tag extinct -m "Tagging the merge commit"
+
+9)git reset --hard HEAD~1
+Nano README.md
+
+10) git branch feature2
+
+11) nano README.md
+Duck
+Mammoth
+Cat
+Git add README.md
+Git commit -m ” Capitalize all animal names”
+
+12) git checkout feature2
+
+touch fix1.txt
+git add fix1.txt
+git commit -m "Add fix1.txt"
+
+touch fix2.txt
+git add fix2.txt
+git commit -m "Add fix2.txt"
+
+13) git checkout main
+Ls
+
+14) git log feature2 --oneline
+git cherry-pick 41d0629
+Ls
+
+15) git checkout -b cleanup_test
+
+Nano README.md
+Bird
+git add README.md
+git commit -m "bird"
+
+Nano README.md
+fish
+git add README.md
+git commit -m "fish"
+
+Nano README.md
+snake
+git add README.md
+git commit -m "snake"
+
+git rebase -i HEAD~3
+
+16) Nano README.md
+Turtle
+git add README.md
+git commit -m "Addid turtle"
+git commit --amend -m "Added turtle”
+
+16/17)  nano fix2.txt
+
+
+
+
+
